@@ -201,6 +201,7 @@ describe('GUIAdapter (declarative actions)', () => {
     );
     await nextTick();
 
+guiAdapter.placingElement = null;
     guiAdapter.propertyPanel = { isVisible: true };
     const lenBefore = circuitService.getElements().length;
 
